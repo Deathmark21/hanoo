@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+  environment = { NEXT_TELEMETRY_DISABLED = "1" }
+
+[functions]
+  node_bundler = "esbuild"
+
+[settings]
+  python_version = "3.11"
+
+[context.production.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "https://pdqvetggypbpggidowib.supabase.co"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBkcXZldGdneXBicGdnaWRvd2liIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI0NDcyNjEsImV4cCI6MjA4ODAyMzI2MX0.YTY8XuITRJgbP-_NiHIpG8JYrY0H4KlZ2RJSyY9xPg4"
